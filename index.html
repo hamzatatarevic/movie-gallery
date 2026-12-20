@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kadar • Movie Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header><strong>◩ KADAR</strong><span id="source"></span></header>
+  <main>
+    <small>FILMSKA KOLEKCIJA &nbsp; / &nbsp; 01</small>
+    <h1>Odaberi film<span>.</span></h1>
+    <div class="tools">
+      <input type="search" id="search" placeholder="Pretraži naslove…" aria-label="Pretraži naslove">
+      <select id="genre" aria-label="Žanr"><option value="">Svi žanrovi</option></select>
+      <select id="sort" aria-label="Redoslijed">
+        <option value="rating">Najbolje ocijenjeni</option>
+        <option value="release_year">Najnoviji</option>
+        <option value="title">Naslov A–Ž</option>
+      </select>
+      <button id="reload">↻ Osvježi</button>
+    </div>
+    <p id="status" role="status"></p>
+    <section id="movies" aria-label="Filmovi"></section>
+  </main>
+  <template id="card">
+    <article>
+      <div class="poster"><b></b><span></span></div>
+      <div class="info"><small></small><h2></h2><p></p></div>
+    </article>
+  </template>
+ 
+</body>
+</html>
